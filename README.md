@@ -23,8 +23,14 @@ I design, build and maintain web applications, APIs and digital products, from u
 ## 🚀 Projects
 
 - **Zon** (co-founder): a QR code ordering solution for restaurants in Benin, connecting customers, staff and the kitchen. I develop the API with AdonisJS and contribute to the product's technical structure.
-- **Pomodocus**: a Flutter mobile app for focus and time management, based on the Pomodoro technique. An Android version has been released.
 - **Business and e-commerce solutions**: websites and applications built or customized for business needs, notably with WordPress, PrestaShop and WooCommerce.
+
+## 🌍 Open source
+
+- **[HeartAI](https://github.com/fabricelifaa/heartai)** · Rust · a local engine that gives AI models a consistent personality and simulated emotions to influence their decisions. Works through an MCP server, or on its own in a game or application.
+- **[Vectorisateur](https://github.com/fabricelifaa/vectorisateur)** · Rust, Tauri · a free Windows and Mac app that turns an image (logo, drawing, anime picture) into clean vector art. Everything runs on your computer.
+- **[Fab2dev Intervention Tracker](https://github.com/fabricelifaa/suivi-interventions)** · PHP, WordPress · a plugin for agencies and freelancers to track interventions on client websites, manage quotas and give clients a read-only dashboard.
+- **[Pomodocus](https://github.com/fabricelifaa/pomodocus)** · Flutter · a Pomodoro app for focus and time management, with a reliable timer, local statistics and an Android home screen widget. An Android version has been released.
 
 ## 🔐 Backend, security and quality
 
@@ -73,6 +79,12 @@ An area I'm actively growing in, through hands-on projects and exploration: AI a
 <img src="https://cdn.simpleicons.org/woocommerce" alt="WooCommerce" height="40" />
 <img src="https://cdn.simpleicons.org/prestashop" alt="PrestaShop" height="40" />
 <img src="https://cdn.simpleicons.org/n8n" alt="n8n" height="40" />
+</p>
+
+**Used in my open source projects**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=rust" alt="Rust" height="40" />
 </p>
 
 **Currently learning**
