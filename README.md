@@ -1,43 +1,110 @@
 # Hi 👋, I'm Fabrice Oliver FABIYI
 
-### Full-stack engineer
+### Full-Stack Developer, Backend-oriented · 7+ years of experience
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=fabricelifaa&label=Profile views&color=0e75b6&style=flat" alt="fabricelifaa" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=fabricelifaa&label=Profile views&color=0e75b6&style=flat" alt="Profile views" /> </p>
 
-- 🔭 I'm currently working on ** a personal mobile application project with Flutter and AdonisJS for the backend.**
+I design, build and maintain web applications, APIs and digital products, from understanding the need to running in production. My core stack is **Node.js, AdonisJS, Vue.js, Nuxt.js and PostgreSQL**. I like solving hard technical problems with pragmatic, maintainable and secure solutions.
 
-- 🌱 I'm currently learning ** how to effectively command AI to produce clean and secure code. 😅 Call me AI COMMANDER!**
+- 🔭 I'm currently working on **a personal mobile application project with Flutter, and AdonisJS for the backend**
 
-- 👯 I'm looking to collaborate on ** small, medium and big projects with big goals, especially AI projects and open source or not**
+- 🌱 I'm currently learning **Java / Spring Boot, and how to effectively command AI to produce clean and secure code. 😅 Call me AI COMMANDER!**
 
-- 🤝 I'm looking for help with **any suggestions, or comments are welcome.**
+- 👯 I'm looking to collaborate on **small, medium and big projects with big goals, especially AI projects, open source or not**
 
-- 💬 Ask me about **Full-stack dev with 7 years’ experience, I build robust, scalable web apps using Vue/Nuxt and Node/Django. I solve complex problems efficiently and adapt to any challenge.**
+- 💼 I'm open to **Full-Stack, Backend or Tech Lead roles, remote or hybrid, in French or English**
 
-- 📫 How to reach me **contact@fab2dev.com**
+- 💬 Ask me about **Node.js, AdonisJS, Vue/Nuxt, REST APIs, authentication and access control**
 
-- ⚡ Fun fact **I'm a bit introverted. Please be patient with me while I analyze you a little.**
+- 🤝 **Any suggestions or comments are welcome**
 
-- 👨‍💻 All of my projects are available at **[https://fab2dev.com](https://fab2dev.com)**
+- ⚡ Fun fact: **I'm a bit introverted. Please be patient with me while I analyze you a little.**
 
-- 📝 I regularly write articles on **[https://www.linkedin.com/in/fabrice-fabiyi-171b38119/](https://www.linkedin.com/in/fabrice-fabiyi-171b38119/)**
+## 🚀 Projects
 
-- 📄 Know about my experiences **[https://drive.google.com/file/d/1x8QHahWCSVnIJVaPKnXH5kelLbh87Eie/view?usp=drive_link](https://drive.google.com/file/d/1x8QHahWCSVnIJVaPKnXH5kelLbh87Eie/view?usp=drive_link)**
+- **Zon** (co-founder): a QR code ordering solution for restaurants in Benin, connecting customers, staff and the kitchen. I develop the API with AdonisJS and contribute to the product's technical structure.
+- **Pomodocus**: a Flutter mobile app for focus and time management, based on the Pomodoro technique. An Android version has been released.
+- **Business and e-commerce solutions**: websites and applications built or customized for business needs, notably with WordPress, PrestaShop and WooCommerce.
 
-<h3 align="left">Connect with me:</h3>
-<div align="left" style="display: flex; align-items: center; gap: 10px;">
-<a href="https://github.com/fabricelifaa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="fabricelifaa" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/fabrice-fabiyi-171b38119" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="fabrice-fabiyi-171b38119" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/https://stackoverflow.com/users/10085581/fabrice-fabiyi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="https://stackoverflow.com/users/10085581/fabrice-fabiyi" height="30" width="40" /></a>
-<a href="https://twitter.com/Fabricelifaa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Fabricelifaa" height="30" width="40" /></a>
-</div>
+## 🔐 Backend, security and quality
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/anaconda" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=anaconda" alt="anaconda" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/bash" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=bash" alt="bash" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/cassandra" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cassandra" alt="cassandra" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/chartjs" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/chartdotjs/FF6384" alt="chartjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/codeigniter" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg" alt="codeigniter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/d3js" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=d3" alt="d3js" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/dart" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=dart" alt="dart" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/django" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=django" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/docker" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/electron" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=electron" alt="electron" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/fastapi" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=fastapi" alt="fastapi" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/firebase" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=firebase" alt="firebase" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flask" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flask" alt="flask" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flutter" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flutter" alt="flutter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/heroku" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=heroku" alt="heroku" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/huggingface" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/huggingface" alt="huggingface" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jekyll" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jekyll/jekyll-original.svg" alt="jekyll" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jenkins" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=jenkins" alt="jenkins" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jest" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=jest" alt="jest" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/kubernetes" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=kubernetes" alt="kubernetes" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/laravel" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=laravel" alt="laravel" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mariadb" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nextjs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nextjs" alt="nextjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nuxtjs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nuxtjs" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/ollama" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/ollama" alt="ollama" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/php" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=php" alt="php" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/quasar" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/quasar/quasar-plain.svg" alt="quasar" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/rabbitMQ" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=rabbitmq" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/redis" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=redis" alt="redis" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/selenium" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=selenium" alt="selenium" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/spring" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=spring" alt="spring" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/svelte" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=svelte" alt="svelte" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tensorflow" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tensorflow" alt="tensorflow" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/typescript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/vuejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=vue" alt="vuejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/vuepress" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="vuepress" width="40" height="40"/> </a></p>
+- JWT and access token authentication
+- Role-based access control (RBAC) with database-driven rules
+- Centralized logging with Logstash, Elasticsearch and Kibana
+- Audit trails recording who did what, and when
+- Automated tests
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=fabricelifaa&show_icons=true&locale=en&layout=compact" alt="fabricelifaa" /></p>
+## 🤖 Applied AI
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=fabricelifaa&show_icons=true&locale=en" alt="fabricelifaa" /></p>
+An area I'm actively growing in, through hands-on projects and exploration: AI assistants and question-answering systems, RAG and semantic search, integrating AI models and APIs into applications, workflow automation with n8n, and evaluating AI agents.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=fabricelifaa&" alt="fabricelifaa" /></p>
+## 🛠️ Languages and Tools
 
+**Backend**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,adonis,py,django,php,laravel" alt="Node.js, Express.js, AdonisJS, Python, Django, PHP, Laravel" height="40" />
+</p>
+
+**Frontend and mobile**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,html,css,js,flutter,dart" alt="Vue.js, Nuxt.js, React, HTML, CSS, JavaScript, Flutter, Dart" height="40" />
+</p>
+
+**Databases**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=postgres,mongodb" alt="PostgreSQL, MongoDB" height="40" />
+</p>
+
+**DevOps and observability**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,elasticsearch" alt="Docker, Kubernetes, AWS, Elasticsearch" height="40" />
+<img src="https://cdn.simpleicons.org/logstash/00BFB3" alt="Logstash" height="40" />
+<img src="https://cdn.simpleicons.org/kibana/E8478B" alt="Kibana" height="40" />
+</p>
+
+**CMS, e-commerce and automation**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress" height="40" />
+<img src="https://cdn.simpleicons.org/woocommerce" alt="WooCommerce" height="40" />
+<img src="https://cdn.simpleicons.org/prestashop" alt="PrestaShop" height="40" />
+<img src="https://cdn.simpleicons.org/n8n" alt="n8n" height="40" />
+</p>
+
+**Currently learning**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=java,spring" alt="Java, Spring Boot" height="40" />
+</p>
+
+## 📫 Connect with me
+
+- Email: **contact@fab2dev.com**
+- Portfolio: **[fab2dev.com](https://fab2dev.com)**
+- Articles: **[LinkedIn](https://www.linkedin.com/in/fabrice-fabiyi-171b38119/)**
+- Experience: **[my resume](https://drive.google.com/file/d/1x8QHahWCSVnIJVaPKnXH5kelLbh87Eie/view?usp=drive_link)**
+
+<p align="left">
+<a href="https://github.com/fabricelifaa"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/fabrice-fabiyi-171b38119"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+<a href="https://stackoverflow.com/users/10085581/fabrice-fabiyi"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="Stack Overflow" height="30" width="40" /></a>
+<a href="https://twitter.com/Fabricelifaa"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" /></a>
+</p>
+
+## 📊 GitHub stats
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=fabricelifaa&show_icons=true&locale=en&layout=compact" alt="Top languages" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=fabricelifaa&show_icons=true&locale=en" alt="GitHub stats" /></p>
+
+<p><img align="center" src="https://streak-stats.demolab.com/?user=fabricelifaa" alt="GitHub streak" /></p>
+
+## 🏓 Ping-pong break
+
+<p align="center">
+<img src="./assets/ping-pong.svg" alt="Animated ping-pong match playing itself in a loop" width="800" />
+</p>
